@@ -1,0 +1,6 @@
+# Compilados
+*.exe
+*.dll
+
+# Misc
+*.user
